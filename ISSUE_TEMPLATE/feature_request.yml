@@ -1,0 +1,25 @@
+name: 改善・追加の提案
+description: 新しい機能・内容の追加や、既存のものの改善を提案する
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 背景・困っていること
+      description: なぜ必要か。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: やりたいこと
+      description: どう変えたいか。案が複数あれば並べる。
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了の条件
+      description: 何ができたら閉じてよいか。
+    validations:
+      required: false

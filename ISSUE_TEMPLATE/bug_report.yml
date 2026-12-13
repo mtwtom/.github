@@ -1,0 +1,35 @@
+name: 不具合の報告
+description: 期待どおりに動かない・表示がおかしいなどの問題を報告する
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 何が起きたか
+      description: 起きている問題を簡潔に書く。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する結果
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: 環境
+      description: OS、ツールのバージョンなど、関係するもの。
+      placeholder: "例: Windows 11 / PowerShell 7.5"
+    validations:
+      required: false
